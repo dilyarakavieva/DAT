@@ -1,0 +1,40 @@
+C:\Users\kavie\AppData\Local\Programs\stack\x86_64-windows\ghc-8.10.7\lib\include\ghcversion.h:
+  hash: c013160c9aa8a98f4638616496dce720c23ceca8ef9d6b3212b654642fbda5e4
+C:\Users\kavie\mihaskell\app\dat-prj\libs\datfw-core-0.2.0.0\.stack-work\dist\ed8db9df\build\autogen\cabal_macros.h:
+  hash: 2799891e11492245a60681c2c97e6a1c4856ca26fb503d433df86f99fd3e379f
+C:\Users\kavie\mihaskell\app\dat-prj\libs\datfw-core-0.2.0.0\datfw-core.cabal:
+  hash: ae0ec0c7ea867a1a5f939f1dcec85ce930f5f731381634bcee16c0491becd510
+C:\Users\kavie\mihaskell\app\dat-prj\libs\datfw-core-0.2.0.0\src\Develop\DatFw.hs:
+  hash: 1e5fad05ef67eb64ed0701a82c4fe362c14a1ab0b8a5a5588fe54daf8f67623b
+C:\Users\kavie\mihaskell\app\dat-prj\libs\datfw-core-0.2.0.0\src\Develop\DatFw\Content.hs:
+  hash: 612667fde732649c7e13b0285de048630ebb18a4a6857927548b68ba756cde01
+C:\Users\kavie\mihaskell\app\dat-prj\libs\datfw-core-0.2.0.0\src\Develop\DatFw\Dispatch.hs:
+  hash: 27cc34b943e4e0d8464363bee7bc137fe739667069e0b737fe716306eee8af06
+C:\Users\kavie\mihaskell\app\dat-prj\libs\datfw-core-0.2.0.0\src\Develop\DatFw\Form.hs:
+  hash: 1bf82ad90371b7b8064b4dd7e0511daadebb90f937b6241b5492ff55298d79a1
+C:\Users\kavie\mihaskell\app\dat-prj\libs\datfw-core-0.2.0.0\src\Develop\DatFw\Form\Fields.hs:
+  hash: 53bb34e19c5bbdd0f27e16925b4959c00b984618ea3c03cf21481d8c2ccda82b
+C:\Users\kavie\mihaskell\app\dat-prj\libs\datfw-core-0.2.0.0\src\Develop\DatFw\Handler.hs:
+  hash: 1a548a45f6f8199cb59d6760318355b60c4168e3b7e96191880ce5bb136d8ff7
+C:\Users\kavie\mihaskell\app\dat-prj\libs\datfw-core-0.2.0.0\src\Develop\DatFw\Internal\Classes.hs:
+  hash: 4d3bbf9186b470989fd8fa02c563196ab0f61054ff569243c771970185806945
+C:\Users\kavie\mihaskell\app\dat-prj\libs\datfw-core-0.2.0.0\src\Develop\DatFw\Internal\Dispatch.hs:
+  hash: 836c049d37ff5b494272c0afbf51ffd0384d2d5f008a770d809c7ef8421b7656
+C:\Users\kavie\mihaskell\app\dat-prj\libs\datfw-core-0.2.0.0\src\Develop\DatFw\Internal\Handler.hs:
+  hash: 96d87e5db2df483ff3ea6ab86c4e5b86bc85ea88e35340a6782105ac3732c6c2
+C:\Users\kavie\mihaskell\app\dat-prj\libs\datfw-core-0.2.0.0\src\Develop\DatFw\Internal\Routing.hs:
+  hash: 02e1f4a6e1597d5b87452d050bac3e3a92ee05dabeb6434db3f99c6f2c4c5a6b
+C:\Users\kavie\mihaskell\app\dat-prj\libs\datfw-core-0.2.0.0\src\Develop\DatFw\Internal\Types.hs:
+  hash: ca392c9aaa86d2c60f8e04b00931416839f4c4b6edb649b5ec980ad66d4b8d9c
+C:\Users\kavie\mihaskell\app\dat-prj\libs\datfw-core-0.2.0.0\src\Develop\DatFw\Template.hs:
+  hash: f67bca877962bc80753088ebfcb7ead9c37484ced6bfaa42b7ac042773efef34
+C:\Users\kavie\mihaskell\app\dat-prj\libs\datfw-core-0.2.0.0\src\Develop\DatFw\Template\Conversions.hs:
+  hash: 271fb9ddf9611f7893a62fa58c259f37e3e5cb35e7be8071e3a5322b83235618
+C:\Users\kavie\mihaskell\app\dat-prj\libs\datfw-core-0.2.0.0\src\Develop\DatFw\Template\DocParsers.hs:
+  hash: bfb407e3bc93e63f9347a3bd1404741e193edf286fc8ca5784b066ca81557143
+C:\Users\kavie\mihaskell\app\dat-prj\libs\datfw-core-0.2.0.0\src\Develop\DatFw\Template\ExprParsers.hs:
+  hash: fbe1e4a874b8b61804180e5ce3bfa30833d566718b09f212ea9908d3fe7276f9
+C:\Users\kavie\mihaskell\app\dat-prj\libs\datfw-core-0.2.0.0\src\Develop\DatFw\Template\Types.hs:
+  hash: 233c19d6b1cba7bb0edcae057bbf69d16b0ca77e807777ce2c0c6f994e5715c7
+C:\Users\kavie\mihaskell\app\dat-prj\libs\datfw-core-0.2.0.0\src\Develop\DatFw\Widget.hs:
+  hash: 245e93b37ce9ce1dffdedf0b16285d97790df676f144909aa3c8be57c4d7dea4
